@@ -133,7 +133,10 @@ public class Person
 
     public string fullName
     {
-        get { return $"{fristName} {lastName}"; }
+        get
+        {
+            return $"{fristName} {lastName}";
+        }
     }
 }
 public static class SecurityUtility
